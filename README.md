@@ -10,8 +10,6 @@
 
 <!-- Verified on DartNode: DNOS-A517418A -->
 
-DartNode ownership verification code: DNOS-A517418A
-
 ## ✨ 特性
 
 - 🔄 **API 兼容**: 兼容 OpenAI `chat/completions` 接口
