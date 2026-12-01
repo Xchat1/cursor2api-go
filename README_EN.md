@@ -6,6 +6,9 @@ A Go service that converts Cursor Web into an OpenAI `chat/completions` compatib
 
 [![Go Version](https://img.shields.io/badge/Go-1.24+-blue.svg)](https://golang.org)
 [![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20Noncommercial-orange.svg)](https://polyformproject.org/licenses/noncommercial/1.0.0/)
+[![Powered by DartNode](https://dartnode.com/branding/DN-Open-Source-sm.png)](https://dartnode.com "Powered by DartNode - Free VPS for Open Source")
+
+<!-- Verified on DartNode: DNOS-A517418A -->
 
 ## ✨ Features
 
