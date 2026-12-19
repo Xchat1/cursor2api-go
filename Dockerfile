@@ -1,5 +1,5 @@
 # ---- Builder stage ----
-FROM golang:1.26.10-alpine@sha256:5cb67f19c5e7994dcb80c074f7cfca8aeeada45bbdca035f73df269cefdcce61 AS builder
+FROM golang:1.26.12-alpine@sha256:4d2cf55d41880773be5cf6ad35fbdd53d3555d44e476a7892594482eac973bbe AS builder
 
 COPY scripts/security-ca.sh /usr/local/bin/security-ca
 RUN apk add --no-cache 'ca-certificates>=20261020-r0' openssl && sh /usr/local/bin/security-ca
@@ -21,7 +21,7 @@ RUN CGO_ENABLED=0 GOOS=linux go build \
     -o /out/cursor2api-go .
 
 # ---- Runtime stage ----
-FROM node:22.23.4-alpine@sha256:fe4f6d74e20370acb04ad889077d14d0f64a9c8ea6a42bc60cddf1e844699914
+FROM node:22.24.0-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400
 
 COPY scripts/security-ca.sh /usr/local/bin/security-ca
 RUN apk add --no-cache 'ca-certificates>=20261020-r0' openssl && sh /usr/local/bin/security-ca
